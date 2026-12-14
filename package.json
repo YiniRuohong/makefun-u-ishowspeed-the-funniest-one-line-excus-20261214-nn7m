@@ -1,0 +1,14 @@
+{
+  "name": "makefun-u-ishowspeed-the-funniest-one-line-excus-20261214-nn7m",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-line excuse from your alarm clock, written to a file by a Node 22+ program.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "license": "MIT"
+}
